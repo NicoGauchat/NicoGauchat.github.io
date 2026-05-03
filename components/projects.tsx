@@ -26,7 +26,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "TrackIt-One",
-    status: "En preparacion",
+    status: "Completado",
     description:
       "Aplicacion de organizacion academica pensada para estudiantes que quieren administrar mejor su tiempo. Integra tareas, materias, calendario, seguimiento de entregas, estadisticas y espacios de concentracion en una sola experiencia.",
     images: [
@@ -44,7 +44,7 @@ const projects: Project[] = [
   },
   {
     title: "Gym Node",
-    status: "En desarrollo",
+    status: "Completado",
     description:
       "Parte de un emprendimiento desarrollado junto a otros dos socios. Sistema de gestion para gimnasios diseñado para centralizar la operacion diaria en una sola plataforma. Permite administrar clientes, asistencias, cuotas, precios e informacion administrativa con una estructura clara, moderna y preparada para crecer.",
     images: [

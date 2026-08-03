@@ -25,6 +25,37 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Mis clases",
+    status: "Completado",
+    description:
+      "Aplicacion web full stack que desarrolle para ayudar a mi mama, profesora particular, a organizar su actividad diaria desde un unico lugar. Centraliza alumnos y familiares responsables, agenda, asistencias, pagos, evaluaciones, escuelas, contactos docentes, estadisticas y reportes en Excel. Me encargue del proceso completo: analisis de necesidades, experiencia de usuario, frontend, backend, base de datos, autenticacion y despliegue.",
+    images: [
+      "/foto/seleccion-final/01-portada-dia-de-hoy.png",
+      "/foto/seleccion-final/02-resumen-mensual.png",
+      "/foto/seleccion-final/03-agenda-semanal.png",
+      "/foto/seleccion-final/04-turnos-semanales.png",
+      "/foto/seleccion-final/05-gestion-de-alumnos.png",
+      "/foto/seleccion-final/06-ficha-de-alumno.png",
+      "/foto/seleccion-final/07-gestion-de-escuelas.png",
+      "/foto/seleccion-final/08-proximas-evaluaciones.png",
+      "/foto/seleccion-final/09-estadisticas.png",
+      "/foto/seleccion-final/10-metricas-del-negocio.png",
+      "/foto/seleccion-final/11-contactos-docentes.png",
+    ],
+    stack: [
+      "React",
+      "Vite",
+      "Cloudflare Workers",
+      "Turso",
+      "SQLite",
+      "JavaScript",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/NicoGauchat/SoftwareMama",
+    demo: null,
+    isPrivate: false,
+  },
+  {
     title: "TrackIt-One",
     status: "Completado",
     description:

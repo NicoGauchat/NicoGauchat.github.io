@@ -15,8 +15,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Telefono",
-    value: "+54 15 3492596566",
-    href: "tel:+543492596566",
+    value: "+54 9 3492 596566",
+    href: "tel:+5493492596566",
   },
   {
     icon: MapPin,

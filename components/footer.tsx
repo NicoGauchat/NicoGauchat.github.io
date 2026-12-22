@@ -15,7 +15,7 @@ const socialLinks = [
     label: "GitHub",
   },
   {
-    href: "https://www.linkedin.com/in/nicol%C3%A1s-gauchat-39b9a1272/",
+    href: "https://www.linkedin.com/in/nicolasgauchat",
     icon: Linkedin,
     label: "LinkedIn",
   },

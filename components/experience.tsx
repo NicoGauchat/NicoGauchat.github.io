@@ -9,7 +9,7 @@ const experiences = [
     title: "Estudiante de Ingenieria Informatica",
     company: "UCSE - Universidad Catolica de Santiago del Estero",
     description:
-      "Cursando el 4to año de la carrera con enfoque en desarrollo backend, bases de datos y arquitectura de software. Participacion activa en proyectos academicos y grupales.",
+      "Cursando el quinto año de la carrera con enfoque en desarrollo backend, bases de datos y arquitectura de software. Participacion activa en proyectos academicos y grupales.",
     skills: ["Algoritmos", "Estructuras de Datos", "POO", "Bases de Datos"],
     icon: "graduation",
   },

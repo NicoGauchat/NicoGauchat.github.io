@@ -85,7 +85,7 @@ export function Hero() {
             </h1>
 
             <p className="text-muted-foreground text-lg lg:text-xl max-w-lg mx-auto lg:mx-0 leading-relaxed mb-10">
-              Estudiante de Ingenieria Informatica especializado en Backend
+              Estudiante de quinto año de Ingeniería Informática especializado en Backend
               Development, APIs RESTful y arquitecturas escalables.
             </p>
 
@@ -134,7 +134,7 @@ export function Hero() {
                 <div className="grid grid-cols-3 gap-8 text-center">
                   <div>
                     <p className="font-serif text-4xl lg:text-5xl font-bold text-accent">
-                      4
+                      5
                     </p>
                     <p className="text-muted-foreground text-sm mt-2">
                       Año Cursando
